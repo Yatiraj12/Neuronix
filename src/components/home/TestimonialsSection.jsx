@@ -5,21 +5,21 @@ import SectionReveal from '../ui-custom/SectionReveal';
 
 const testimonials = [
   {
-    name: 'Sarah Johnson',
-    role: 'CEO, TechVentures',
-    content: 'Neuronix transformed our entire digital infrastructure. Their AI solutions increased our operational efficiency by 40%. Truly world-class work.',
+    name: 'Rahul Sharma',
+    role: 'Founder, EduGrowth',
+    content: 'Neuronics Technologies delivered exactly what our business needed. Their team clearly understood our requirements and implemented a scalable solution within the timeline.',
     rating: 5,
   },
   {
-    name: 'Michael Chen',
-    role: 'CTO, DataFlow Inc',
-    content: 'The team at Neuronix delivered our cloud migration ahead of schedule and under budget. Their expertise in cloud architecture is unmatched.',
+    name: 'Anjali Verma',
+    role: 'Director, HealthPlus',
+    content: 'Working with Neuronics Technologies was a great experience. Their expertise in website development and automation helped us improve our operations significantly.',
     rating: 5,
   },
   {
-    name: 'Emma Williams',
-    role: 'Founder, AppSphere',
-    content: 'From concept to launch, Neuronix built our mobile app with incredible attention to detail. Our user engagement increased by 300%.',
+    name: 'Vikram Patel',
+    role: 'CEO, RetailBoost',
+    content: 'The digital marketing strategies provided by Neuronics Technologies helped us increase our online visibility and generate consistent leads for our business.',
     rating: 5,
   },
 ];

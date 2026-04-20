@@ -26,20 +26,25 @@ export default function CTABanner() {
             <div className="max-w-lg">
               <div className="flex items-center gap-2 mb-4">
                 <Zap size={18} className="text-primary-foreground" />
-                <span className="text-sm font-medium text-primary-foreground/80">Ready to innovate?</span>
+                <span className="text-sm font-medium text-primary-foreground/80">
+                  Let’s grow together
+                </span>
               </div>
+
               <h2 className="text-3xl lg:text-4xl font-bold font-heading text-primary-foreground">
-                Let's Build Something Amazing Together
+                Ready to Transform Your Business with Technology?
               </h2>
+
               <p className="text-primary-foreground/70 mt-4 text-sm leading-relaxed">
-                Partner with Neuronix Technologies and transform your vision into reality with our cutting-edge solutions.
+                Partner with Neuronics Technologies to build powerful digital solutions that improve efficiency, visibility, and business growth.
               </p>
             </div>
+
             <Link
               to="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 bg-foreground text-background font-semibold rounded-xl hover:scale-105 transition-transform duration-300 text-sm whitespace-nowrap"
             >
-              Start Your Project <ArrowRight size={16} />
+              Book Free Consultation <ArrowRight size={16} />
             </Link>
           </div>
         </motion.div>

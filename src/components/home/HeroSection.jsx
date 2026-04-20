@@ -34,8 +34,8 @@ export default function HeroSection() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="text-4xl sm:text-5xl lg:text-7xl font-bold font-heading leading-tight tracking-tight"
           >
-            Crafting Your Digital Future with Intelligent{' '}
-            <span className="text-primary text-glow">Designs</span>
+            Empowering Businesses with{' '}
+            <span className="text-primary text-glow">Smart IT Solutions</span>
           </motion.h1>
 
           <motion.p
@@ -44,7 +44,7 @@ export default function HeroSection() {
             transition={{ duration: 0.7, delay: 0.5 }}
             className="text-base sm:text-lg text-muted-foreground mt-6 max-w-xl leading-relaxed"
           >
-            We build smart, scalable tech solutions that drive innovation and help businesses thrive in the digital era.
+            Custom Software Development, Website Development & Digital Marketing Services Designed to Help Your Business Grow Faster
           </motion.p>
 
           <motion.div
@@ -57,15 +57,25 @@ export default function HeroSection() {
               to="/contact"
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-primary-foreground font-semibold rounded-xl glow-red hover:scale-105 transition-transform duration-300 btn-ripple text-sm"
             >
-              Get a Quote <ArrowRight size={16} />
+              Get Free Consultation <ArrowRight size={16} />
             </Link>
             <Link
-              to="/portfolio"
+              to="/contact"
               className="inline-flex items-center gap-2 px-7 py-3.5 glass-card text-foreground font-semibold rounded-xl hover:border-primary/30 transition-all duration-300 text-sm"
             >
-              View Our Work
+              Request a Quote
             </Link>
           </motion.div>
+
+          {/* Trust Line */}
+          <motion.p
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.85 }}
+            className="text-xs text-muted-foreground mt-6"
+          >
+            Reliable | Scalable | Cost-Effective Technology Solutions for Modern Businesses
+          </motion.p>
 
           {/* Stats strip */}
           <motion.div

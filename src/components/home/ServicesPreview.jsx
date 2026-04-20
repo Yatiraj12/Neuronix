@@ -5,11 +5,31 @@ import ServiceCard from '../cards/ServiceCard';
 import SectionReveal from '../ui-custom/SectionReveal';
 
 const services = [
-  { icon: Globe, title: 'Web Development', description: 'Modern, responsive web applications built with cutting-edge technologies for maximum performance and user experience.' },
-  { icon: Brain, title: 'AI Solutions', description: 'Intelligent systems powered by machine learning and deep learning to automate decisions and unlock insights.' },
-  { icon: Cloud, title: 'Cloud Services', description: 'Scalable cloud infrastructure and migration services to ensure your business runs efficiently at any scale.' },
-  { icon: Smartphone, title: 'App Development', description: 'Native and cross-platform mobile apps that deliver seamless experiences across all devices.' },
-  { icon: Workflow, title: 'Automation', description: 'End-to-end business process automation to reduce costs, eliminate errors, and boost productivity.' },
+  { 
+    icon: Brain, 
+    title: 'Custom Software Development', 
+    description: 'Smart, scalable software solutions designed to automate operations, improve efficiency, and support business growth.' 
+  },
+  { 
+    icon: Globe, 
+    title: 'Website Development', 
+    description: 'Professional, responsive, and SEO-ready websites built to convert visitors into customers and strengthen your online presence.' 
+  },
+  { 
+    icon: Workflow, 
+    title: 'Digital Marketing Services', 
+    description: 'Performance-driven marketing strategies to increase visibility, generate leads, and boost your business revenue.' 
+  },
+  { 
+    icon: Cloud, 
+    title: 'Business IT Solutions', 
+    description: 'Technology consulting and automation systems designed to streamline workflows and enhance productivity.' 
+  },
+  { 
+    icon: Smartphone, 
+    title: 'Mobile App Development', 
+    description: 'High-quality mobile applications for Android and iOS that deliver seamless user experiences across all devices.' 
+  },
 ];
 
 export default function ServicesPreview() {
@@ -19,12 +39,12 @@ export default function ServicesPreview() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionReveal>
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <span className="text-xs text-primary font-semibold uppercase tracking-widest">What We Do</span>
+            <span className="text-xs text-primary font-semibold uppercase tracking-widest">Our Core Services</span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading mt-4">
               Our <span className="text-primary">Services</span>
             </h2>
             <p className="text-muted-foreground mt-4 text-base">
-              From concept to deployment, we deliver end-to-end technology solutions tailored to your business needs.
+              We provide end-to-end digital solutions tailored to your business needs.
             </p>
           </div>
         </SectionReveal>
